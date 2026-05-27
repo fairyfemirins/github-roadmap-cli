@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GitHub Roadmap Timeline</title>
+  <script src="https://cdn.jsdelivr.net/npm/vis-timeline@7.7.2/dist/vis-timeline-graph2d.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/vis-timeline@7.7.2/dist/vis-timeline-graph2d.min.css" rel="stylesheet" type="text/css" />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    #timeline { height: 600px; border: 1px solid #ddd; }
+    .status-closed { background-color: #d4edda; }
+    .status-open { background-color: #f8d7da; }
+  </style>
+</head>
+<body>
+  <h1>GitHub Roadmap Timeline</h1>
+  <div id="timeline"></div>
+  
+  <script>
+    // DATA_PLACEHOLDER
+    const container = document.getElementById('timeline');
+    const timeline = new vis.Timeline(container, items, {});
+  </script>
+</body>
+</html>
